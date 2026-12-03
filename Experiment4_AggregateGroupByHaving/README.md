@@ -38,11 +38,8 @@ HAVING condition;
 
 **Question 1**
 --
--- Paste Question 1 here
+<img width="1153" height="768" alt="image" src="https://github.com/user-attachments/assets/6fd0b779-9471-42ab-a2b2-e01545421e7c" />
 
-```sql
--- Paste your SQL code below for Question 1
-```
 
 **Output:**
 
@@ -50,111 +47,93 @@ HAVING condition;
 
 **Question 2**
 ---
--- Paste Question 2 here
+<img width="1062" height="675" alt="image" src="https://github.com/user-attachments/assets/34cf9e45-88d0-49e5-9011-b6489ae2fcb0" />
 
-```sql
--- Paste your SQL code below for Question 2
-```
 
 **Output:**
 
-![Output2](output.png)
+<img width="738" height="593" alt="image" src="https://github.com/user-attachments/assets/d59d0ac9-284a-48a6-9131-d1bfea0f5b4d" />
+
 
 **Question 3**
 ---
--- Paste Question 3 here
+<img width="1091" height="856" alt="image" src="https://github.com/user-attachments/assets/d6ee964a-cf12-48ab-9a0c-68671099edd7" />
 
-```sql
--- Paste your SQL code below for Question 3
-```
 
 **Output:**
 
-![Output3](output.png)
+<img width="772" height="720" alt="image" src="https://github.com/user-attachments/assets/a9cb72cd-16d4-49cc-9dfd-44c4131a13d3" />
+
 
 **Question 4**
 ---
--- Paste Question 4 here
+<img width="1198" height="668" alt="image" src="https://github.com/user-attachments/assets/f1e48d35-5b5b-4851-b75b-d6d7f5e2d658" />
 
-```sql
--- Paste your SQL code below for Question 4
-```
 
 **Output:**
 
-![Output4](output.png)
+<img width="438" height="378" alt="image" src="https://github.com/user-attachments/assets/1c5d2eee-b408-4881-9e60-b9d47f9c1be5" />
+
 
 **Question 5**
 ---
--- Paste Question 5 here
+<img width="890" height="610" alt="image" src="https://github.com/user-attachments/assets/5b96df7f-0025-4715-bef9-3dc3e7664724" />
 
-```sql
--- Paste your SQL code below for Question 5
-```
 
 **Output:**
 
-![Output5](output.png)
+<img width="432" height="362" alt="image" src="https://github.com/user-attachments/assets/75270d1d-fc34-43b5-b4a8-1570fb3be013" />
+
 
 **Question 6**
 ---
--- Paste Question 6 here
+<img width="998" height="716" alt="image" src="https://github.com/user-attachments/assets/af94304f-ed70-4751-9bfe-1783a87d049d" />
 
-```sql
--- Paste your SQL code below for Question 6
-```
 
 **Output:**
 
-![Output6](output.png)
+<img width="645" height="375" alt="image" src="https://github.com/user-attachments/assets/b8b38d7f-a26d-4070-97ce-1e8e543d91e3" />
+
 
 **Question 7**
 ---
--- Paste Question 7 here
+<img width="1132" height="686" alt="image" src="https://github.com/user-attachments/assets/3d30135f-cd9d-4331-a382-11fb1fc400ff" />
 
-```sql
--- Paste your SQL code below for Question 7
-```
 
 **Output:**
 
-![Output7](output.png)
+<img width="870" height="372" alt="image" src="https://github.com/user-attachments/assets/a78e5214-73e5-43f7-8d18-d6ab2d4495ba" />
+
 
 **Question 8**
 ---
--- Paste Question 8 here
+<img width="1232" height="753" alt="image" src="https://github.com/user-attachments/assets/f42c287e-522e-4e6b-81f3-68f0110e019f" />
 
-```sql
--- Paste your SQL code below for Question 8
-```
 
 **Output:**
 
-![Output8](output.png)
+<img width="763" height="435" alt="image" src="https://github.com/user-attachments/assets/88739e7d-747e-4ddf-bda6-7e045a1860d5" />
+
 
 **Question 9**
 ---
--- Paste Question 9 here
+<img width="1173" height="611" alt="image" src="https://github.com/user-attachments/assets/00bd62a6-3f08-488f-b600-548ec61b170c" />
 
-```sql
--- Paste your SQL code below for Question 9
-```
 
 **Output:**
 
-![Output9](output.png)
+<img width="783" height="495" alt="image" src="https://github.com/user-attachments/assets/c7612998-07a3-4235-99a6-e3aeb2d80604" />
+
 
 **Question 10**
 ---
--- Paste Question 10 here
+<img width="1208" height="792" alt="image" src="https://github.com/user-attachments/assets/7a152961-dc29-45de-8b57-ce051d9d64ad" />
 
-```sql
--- Paste your SQL code below for Question 10
-```
 
 **Output:**
 
-![Output10](output.png)
+<img width="696" height="490" alt="image" src="https://github.com/user-attachments/assets/d39c46b1-290f-49f8-a235-93b68c841415" />
+
 
 
 ## RESULT
