@@ -1,5 +1,3 @@
-<img width="1327" height="853" alt="721233638-3b2cb5d9-51d9-4899-b125-546a23ed6bf1" src="https://github.com/user-attachments/assets/8d186d0a-d59c-49c0-b6ed-9521fb3927ad" /># Experiment 6: Joins
-
 ## AIM
 To study and implement different types of joins.
 
